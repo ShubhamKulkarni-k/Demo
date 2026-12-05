@@ -1,2 +1,2 @@
 # Demo
-This is my irst Git Repository
+This is my First Git Repository
